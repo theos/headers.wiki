@@ -1,6 +1,4 @@
-## Developer Notes
-
-### Theos no longer provides headers for some libraries that provide headers through their own releases
+## Theos no longer provides headers for some libraries that provide headers through their own releases
 
 For example, OpenSSL provides its headers through either the `libssl-dev` or `openssl` packages and libachive provides its headers through either the `libarchive-dev` or `libarchive` packages. This more easily allows developers to use the headers matching their deployment target.
 
